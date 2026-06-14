@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phishing Website Detector</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Phishing Website Detector</h1>
+    <p class="subtitle">Enter a website URL and check whether it looks safe, suspicious, or phishing.</p>
+
+    <div class="card">
+      <label for="urlInput" class="label">Website URL</label>
+      <div class="input-row">
+        <input type="text" id="urlInput" placeholder="https://example.com" />
+        <button id="checkBtn">Check URL</button>
+      </div>
+      <div class="examples">
+        <span>Try:</span>
+        <button class="sample-btn" data-url="https://google.com">Safe sample</button>
+        <button class="sample-btn" data-url="http://secure-login-free-bonus.example.com">Suspicious sample</button>
+      </div>
+    </div>
+
+    <div id="resultBox" class="result hidden">
+      <h2 id="verdict"></h2>
+      <p><strong>Risk Score:</strong> <span id="score"></span></p>
+      <h3>Reasons</h3>
+      <ul id="reasons"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
